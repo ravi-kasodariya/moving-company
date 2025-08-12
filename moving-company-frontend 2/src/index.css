@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.full-page-bg {
+  background-color: #ACBFA4; /* any color */
+  min-height: 100vh; /* full viewport height */
+  padding-top: 40px; /* similar to mt-5 */
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.full-form-bg {
+  background-color: #8CADA7; /* any color */
+}
+
+.quote-box {
+  background-color: #B7990D; /* light blue, you can change */
+  
+}
